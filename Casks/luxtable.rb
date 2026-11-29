@@ -1,6 +1,6 @@
 cask "luxtable" do
-  version "0.6.3"
-  sha256 "565da77c9a9327023555eb6d703f84aafdf38abdaefcf7a9dc788ae20881f6fc"
+  version "0.6.4"
+  sha256 "512256a3c287842e564e477b098f7ed712f40b778908af918770470f687d1854"
 
   url "https://github.com/sbaillar/luxtable/releases/download/v#{version}/Luxtable-#{version}-macos-arm64.dmg"
   name "Luxtable"
